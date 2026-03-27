@@ -1,0 +1,23 @@
+name = "john"
+
+user ={
+    name: "john",
+    email:"john@gmail.com",
+    Password:"123456"
+}
+user.name
+arr[0]
+arr.push("English)
+
+users =[
+    {
+        name: "John",
+        email:"john@gmail.com",
+        password:"1234"
+    },
+     {
+        name: "bob",
+        email:"bob@gmail.com",
+        password:"123456"
+    }
+]

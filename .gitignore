@@ -1,0 +1,52 @@
+<<<<<<< HEAD
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# build folders
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+=======
+# Node modules
+node_modules/
+node-app-backend/node_modules/
+node-app-frontend/node_modules/
+
+# Environment variables
+.env
+node-app-backend/.env
+node-app-frontend/.env
+
+# React / Vite build files
+node-app-frontend/dist/
+node-app-frontend/build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+>>>>>>> 9288d55acbbc95311d1e65f71c80bbd918e55dad
