@@ -25,7 +25,6 @@ const userModel = mongoose.model("users",userSchema);
 app.post("/users",async(req,res)=>{
     const body = req.body;
     const response = await userModel.create(body)
-
     res.json(response)
 });
 app.get("/users",async (req,res)=>{
